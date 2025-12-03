@@ -1,0 +1,5 @@
+{
+  "name": "Nebula AI - Interactive Particle System",
+  "description": "A real-time, interactive 3D particle system powered by Three.js and controlled by Gemini AI. Describe an atmosphere or effect, and watch the particles adapt.",
+  "requestFramePermissions": []
+}
